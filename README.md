@@ -1,4 +1,4 @@
-# mc-mod-names-zh
+# PW-MCmod-Translate-Table-zh
 
 Minecraft 模组的中文名对照表：用玩家习惯的中文叫法，找到对应的 Modrinth 项目。
 
