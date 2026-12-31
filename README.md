@@ -2,7 +2,7 @@
 
 Minecraft 模组的中文名对照表：用玩家习惯的中文叫法，找到对应的 Modrinth 项目。
 
-最初为 [Pixel World](https://github.com/zhuzhi-09/PixelWorld) 启动器的中文搜索整理，其他项目也可以使用。
+最初为 [Pixel World](https://github.com/zhuzhi-09/PixelWorld) 启动器的中文搜索整理。
 
 ## 收录原则
 
@@ -14,11 +14,5 @@ Minecraft 模组的中文名对照表：用玩家习惯的中文叫法，找到�
 ## 补充或纠正
 
 改数据文件，提一个 PR，写明这个叫法的依据，例如模组自带的中文语言文件或项目页面。
-
-## 许可
-
-本仓库自行整理的数据和脚本使用 [Apache-2.0](LICENSE)。
-
-如果以后加入其他来源的数据，会放在单独的目录里，写明来源和它自己的许可，不与上面的内容混在一起。
 
 本项目与 Mojang、Microsoft、Modrinth 和 MC 百科没有隶属关系。
