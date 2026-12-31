@@ -1,12 +1,22 @@
 {
-  "农夫乐事": ["farmers-delight", "farmers-delight-refabricated"],
+  "下界乐事": ["nethers-delight", "nethers-delight-refabricated"],
+  "传送石": ["fwaystones", "waystones"],
+  "农夫乐事": ["farmers-delight", "farmers-delight-fabric", "farmers-delight-refabricated"],
+  "剔除较少的树叶": ["cull-less-leaves", "cull-less-leaves-reforged"],
   "原理图": ["forgematica", "litematica"],
+  "多元乐事": ["cultural-delights", "cultural-delights-fabric"],
   "小地图": ["journeymap", "xaeros-minimap"],
   "投影": ["forgematica", "litematica"],
   "无尽贪婪": ["avaritianeo", "re-avaritia"],
+  "机械动力": ["create", "create-fabric"],
+  "机械动力：汽鸣铁道": ["create-steam-n-rails", "create-steam-n-rails-1.21.1"],
+  "烧烤乐事": ["barbeques-delight", "barbeques-delight-forge"],
   "精妙存储": ["sophisticated-storage", "sophisticated-storage-unofficial-fabric-port"],
+  "精妙核心": ["sophisticated-core", "sophisticated-core-unofficial-fabric-port"],
   "精妙背包": ["sophisticated-backpacks", "sophisticated-backpacks-unoffical-fabric-port"],
+  "结构变体": ["repurposed-structures-fabric", "repurposed-structures-forge"],
   "蜜蜂维度": ["the-bumblezone", "the-bumblezone-fabric"],
   "蜜蜂领域": ["the-bumblezone", "the-bumblezone-fabric"],
+  "轻松建造": ["effortless", "effortless-building"],
   "连锁挖矿": ["vein-mining", "veinminer"]
 }
