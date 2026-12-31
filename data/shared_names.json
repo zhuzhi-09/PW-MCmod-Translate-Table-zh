@@ -1,0 +1,12 @@
+{
+  "农夫乐事": ["farmers-delight", "farmers-delight-refabricated"],
+  "原理图": ["forgematica", "litematica"],
+  "小地图": ["journeymap", "xaeros-minimap"],
+  "投影": ["forgematica", "litematica"],
+  "无尽贪婪": ["avaritianeo", "re-avaritia"],
+  "精妙存储": ["sophisticated-storage", "sophisticated-storage-unofficial-fabric-port"],
+  "精妙背包": ["sophisticated-backpacks", "sophisticated-backpacks-unoffical-fabric-port"],
+  "蜜蜂维度": ["the-bumblezone", "the-bumblezone-fabric"],
+  "蜜蜂领域": ["the-bumblezone", "the-bumblezone-fabric"],
+  "连锁挖矿": ["vein-mining", "veinminer"]
+}
